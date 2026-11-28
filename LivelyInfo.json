@@ -1,8 +1,8 @@
 {
-  "AppVersion": "3.0.0.0",
-  "Title": "IVY • Weather Glass V3",
+  "AppVersion": "4.2.0.0",
+  "Title": "IVY • Weather Glass V4.2",
   "Thumbnail": "thumbnail.jpg",
-  "Desc": "Realistischeres Wetterglas mit variableren Regentropfen, komplexerer Aurora und erweiterten Live-Einstellungen.",
+  "Desc": "Wasserphysik und Aurora mit Schnee-Fix und benannten Profilen.",
   "Author": "IVY",
   "License": "",
   "Contact": "",

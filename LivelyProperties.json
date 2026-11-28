@@ -1,4 +1,33 @@
 {
+  "labelProfiles": {
+    "type": "label",
+    "value": "IVY PROFILE"
+  },
+  "profilePanel": {
+    "type": "button",
+    "text": "IVY-Profilmanager öffnen / schließen",
+    "value": "open"
+  },
+  "profileName": {
+    "type": "textbox",
+    "text": "Profilname (frei wählbar)",
+    "value": "Mein Profil"
+  },
+  "profileSave": {
+    "type": "button",
+    "text": "Aktuelle Einstellungen unter diesem Namen speichern",
+    "value": "save"
+  },
+  "profileLoad": {
+    "type": "button",
+    "text": "Profil mit diesem Namen laden",
+    "value": "load"
+  },
+  "profileDelete": {
+    "type": "button",
+    "text": "Profil mit diesem Namen löschen (Bestätigung im Manager)",
+    "value": "delete"
+  },
   "labelWeather": {
     "type": "label",
     "value": "WETTER & ATMOSPHÄRE"
@@ -28,6 +57,11 @@
     "max": 100,
     "step": 1,
     "help": "Wetter-Intensität"
+  },
+  "snowEnabled": {
+    "type": "checkbox",
+    "text": "Schnee und Hagel erlauben (AUS = vollständig aus)",
+    "value": false
   },
   "snowPower": {
     "type": "slider",
@@ -269,7 +303,7 @@
   "dropSize": {
     "type": "slider",
     "text": "Tropfengröße",
-    "value": 120,
+    "value": 135,
     "min": 35,
     "max": 220,
     "step": 1,
@@ -296,7 +330,7 @@
   "trail": {
     "type": "slider",
     "text": "Wasserspuren",
-    "value": 83,
+    "value": 92,
     "min": 0,
     "max": 100,
     "step": 1,
@@ -332,7 +366,7 @@
   "condensation": {
     "type": "slider",
     "text": "Kondenswasser / feine Beschlagstruktur",
-    "value": 35,
+    "value": 62,
     "min": 0,
     "max": 100,
     "step": 1,
@@ -385,12 +419,120 @@
   },
   "streak": {
     "type": "slider",
-    "text": "Regen im Hintergrund",
-    "value": 16,
+    "text": "Regen im Hintergrund (keine Schneeflocken)",
+    "value": 0,
     "min": 0,
     "max": 100,
     "step": 1,
     "help": "Regen im Hintergrund"
+  },
+  "labelPhysics": {
+    "type": "label",
+    "value": "WASSERPHYSIK & RINNEN"
+  },
+  "gravity": {
+    "type": "slider",
+    "text": "Schwerkraft",
+    "value": 100,
+    "min": 0,
+    "max": 180,
+    "step": 1
+  },
+  "adhesion": {
+    "type": "slider",
+    "text": "Haftung / Oberflächenspannung",
+    "value": 48,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "coalescence": {
+    "type": "slider",
+    "text": "Zusammenfließen / Kontaktbereich",
+    "value": 92,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "heavyDrops": {
+    "type": "slider",
+    "text": "Schwere große Tropfen",
+    "value": 68,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "wetGuide": {
+    "type": "slider",
+    "text": "Rinnen folgen / Wasser aufnehmen",
+    "value": 85,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "dropStretch": {
+    "type": "slider",
+    "text": "Tropfenverformung beim Fließen",
+    "value": 76,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "trailWidth": {
+    "type": "slider",
+    "text": "Rinnenbreite",
+    "value": 66,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "filmAmount": {
+    "type": "slider",
+    "text": "Wasserfilm / Nässe",
+    "value": 80,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "filmFlow": {
+    "type": "slider",
+    "text": "Rinnen-Abfluss nach unten",
+    "value": 45,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "filmSpread": {
+    "type": "slider",
+    "text": "Rinnen seitlich verbinden",
+    "value": 44,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "trailDrying": {
+    "type": "slider",
+    "text": "Rinnen trocknen (0 = nie)",
+    "value": 18,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "filmRefraction": {
+    "type": "slider",
+    "text": "Rinnen-Lichtbrechung",
+    "value": 75,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "filmShine": {
+    "type": "slider",
+    "text": "Rinnen-Glanz",
+    "value": 64,
+    "min": 0,
+    "max": 100,
+    "step": 1
   },
   "labelAurora": {
     "type": "label",
@@ -414,7 +556,7 @@
   "auroraPower": {
     "type": "slider",
     "text": "Aurora-Intensität",
-    "value": 48,
+    "value": 42,
     "min": 0,
     "max": 100,
     "step": 1,
@@ -509,6 +651,62 @@
     "max": 100,
     "step": 1,
     "help": "Weicher Lichtschein der Aurora"
+  },
+  "auroraC": {
+    "type": "color",
+    "text": "Aurora-Farbe 3 / obere Atmosphäre",
+    "value": "#e07cff"
+  },
+  "auroraForm": {
+    "type": "dropdown",
+    "text": "Aurora-Form",
+    "value": 0,
+    "items": [
+      "Natürliche Vorhänge",
+      "Horizontale Bögen",
+      "Korona / Fächer",
+      "Diffuse Polarlichter"
+    ]
+  },
+  "auroraAltitude": {
+    "type": "slider",
+    "text": "Aurora-Höhe der Lichtvorhänge",
+    "value": 66,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "auroraTurbulence": {
+    "type": "slider",
+    "text": "Aurora-Turbulenz / organische Struktur",
+    "value": 60,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "auroraColorSpread": {
+    "type": "slider",
+    "text": "Aurora-Farbverteilung",
+    "value": 62,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "auroraPulse": {
+    "type": "slider",
+    "text": "Aurora-Intensitätswellen",
+    "value": 35,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "auroraPerspective": {
+    "type": "slider",
+    "text": "Aurora-Tiefenperspektive",
+    "value": 68,
+    "min": 0,
+    "max": 100,
+    "step": 1
   },
   "labelPerformance": {
     "type": "label",
