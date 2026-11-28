@@ -1,8 +1,8 @@
 {
-  "AppVersion": "4.2.0.0",
-  "Title": "IVY • Weather Glass V4.2",
+  "AppVersion": "4.5.0.0",
+  "Title": "IVY • Weather Glass V4.5 Native",
   "Thumbnail": "thumbnail.jpg",
-  "Desc": "Wasserphysik und Aurora mit Schnee-Fix und benannten Profilen.",
+  "Desc": "Wasserphysik und Aurora. Ausschließlich native Lively-Einstellungen, ohne Studio oder Server.",
   "Author": "IVY",
   "License": "",
   "Contact": "",

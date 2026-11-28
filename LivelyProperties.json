@@ -1,36 +1,31 @@
 {
   "labelProfiles": {
     "type": "label",
-    "value": "IVY PROFILE"
-  },
-  "profilePanel": {
-    "type": "button",
-    "text": "IVY-Profilmanager öffnen / schließen",
-    "value": "open"
+    "value": "01  •  PROFILE"
   },
   "profileName": {
     "type": "textbox",
-    "text": "Profilname (frei wählbar)",
+    "text": "Profilname (zum Speichern oder Laden)",
     "value": "Mein Profil"
   },
   "profileSave": {
     "type": "button",
-    "text": "Aktuelle Einstellungen unter diesem Namen speichern",
-    "value": "save"
+    "text": "Aktuelle Einstellungen speichern / überschreiben",
+    "value": "Speichern"
   },
   "profileLoad": {
     "type": "button",
     "text": "Profil mit diesem Namen laden",
-    "value": "load"
+    "value": "Laden"
   },
   "profileDelete": {
     "type": "button",
-    "text": "Profil mit diesem Namen löschen (Bestätigung im Manager)",
-    "value": "delete"
+    "text": "Profil löschen (zweimal klicken)",
+    "value": "Löschen"
   },
   "labelWeather": {
     "type": "label",
-    "value": "WETTER & ATMOSPHÄRE"
+    "value": "02  •  WETTER & ATMOSPHÄRE"
   },
   "weatherMode": {
     "type": "dropdown",
@@ -56,7 +51,12 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Wetter-Intensität"
+    "help": "Wetter-Intensität",
+    "tick": 1
+  },
+  "labelSnow": {
+    "type": "label",
+    "value": "SCHNEE & HAGEL"
   },
   "snowEnabled": {
     "type": "checkbox",
@@ -70,7 +70,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Zusätzlicher Schnee"
+    "help": "Zusätzlicher Schnee",
+    "tick": 1
   },
   "snowSize": {
     "type": "slider",
@@ -79,7 +80,8 @@
     "min": 30,
     "max": 200,
     "step": 1,
-    "help": "Schneeflocken-Größe"
+    "help": "Schneeflocken-Größe",
+    "tick": 1
   },
   "snowSpeed": {
     "type": "slider",
@@ -88,7 +90,12 @@
     "min": 0,
     "max": 200,
     "step": 1,
-    "help": "Schnee-Geschwindigkeit"
+    "help": "Schnee-Geschwindigkeit",
+    "tick": 1
+  },
+  "labelAtmosphere": {
+    "type": "label",
+    "value": "NEBEL & GEWITTER"
   },
   "fogPower": {
     "type": "slider",
@@ -97,7 +104,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Zusätzlicher Nebel"
+    "help": "Zusätzlicher Nebel",
+    "tick": 1
   },
   "fogSpeed": {
     "type": "slider",
@@ -106,7 +114,8 @@
     "min": 0,
     "max": 150,
     "step": 1,
-    "help": "Nebel-Bewegung"
+    "help": "Nebel-Bewegung",
+    "tick": 1
   },
   "cloudPower": {
     "type": "slider",
@@ -115,7 +124,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Wolken / Dunst"
+    "help": "Wolken / Dunst",
+    "tick": 1
   },
   "lightning": {
     "type": "checkbox",
@@ -129,7 +139,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Blitz-Helligkeit"
+    "help": "Blitz-Helligkeit",
+    "tick": 1
   },
   "lightningRate": {
     "type": "slider",
@@ -138,7 +149,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Blitz-Häufigkeit"
+    "help": "Blitz-Häufigkeit",
+    "tick": 1
   },
   "frost": {
     "type": "slider",
@@ -147,7 +159,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Frost am Glasrand"
+    "help": "Frost am Glasrand",
+    "tick": 1
   },
   "dayMode": {
     "type": "dropdown",
@@ -159,6 +172,14 @@
       "Tag (kühler Lichtfilter)",
       "Automatisch nach Uhrzeit"
     ]
+  },
+  "labelCity": {
+    "type": "label",
+    "value": "03  •  SZENE & LICHT"
+  },
+  "labelBackground": {
+    "type": "label",
+    "value": "HINTERGRUNDBILD"
   },
   "sceneMode": {
     "type": "dropdown",
@@ -183,10 +204,6 @@
     "text": "Himmel-Farbe",
     "value": "#10263d"
   },
-  "labelCity": {
-    "type": "label",
-    "value": "NEON-STADT"
-  },
   "brightness": {
     "type": "slider",
     "text": "Helligkeit",
@@ -194,7 +211,8 @@
     "min": 0,
     "max": 180,
     "step": 1,
-    "help": "Helligkeit"
+    "help": "Helligkeit",
+    "tick": 1
   },
   "contrast": {
     "type": "slider",
@@ -203,7 +221,8 @@
     "min": 25,
     "max": 180,
     "step": 1,
-    "help": "Kontrast"
+    "help": "Kontrast",
+    "tick": 1
   },
   "saturation": {
     "type": "slider",
@@ -212,7 +231,8 @@
     "min": 0,
     "max": 200,
     "step": 1,
-    "help": "Farbsättigung"
+    "help": "Farbsättigung",
+    "tick": 1
   },
   "blur": {
     "type": "slider",
@@ -221,7 +241,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Hintergrund-Unschärfe"
+    "help": "Hintergrund-Unschärfe",
+    "tick": 1
   },
   "glow": {
     "type": "slider",
@@ -230,7 +251,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Neon-Glow"
+    "help": "Neon-Glow",
+    "tick": 1
   },
   "zoom": {
     "type": "slider",
@@ -239,7 +261,8 @@
     "min": 100,
     "max": 170,
     "step": 1,
-    "help": "Zoom"
+    "help": "Zoom",
+    "tick": 1
   },
   "vignette": {
     "type": "slider",
@@ -248,7 +271,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Randabdunklung"
+    "help": "Randabdunklung",
+    "tick": 1
   },
   "cityTint": {
     "type": "slider",
@@ -257,7 +281,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Stadt-Farbtönung"
+    "help": "Stadt-Farbtönung",
+    "tick": 1
   },
   "cityColor": {
     "type": "color",
@@ -271,7 +296,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Lichtbewegung"
+    "help": "Lichtbewegung",
+    "tick": 1
   },
   "parallax": {
     "type": "slider",
@@ -280,11 +306,12 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Maus-Parallaxe"
+    "help": "Maus-Parallaxe",
+    "tick": 1
   },
   "labelRain": {
     "type": "label",
-    "value": "REGEN & GLAS"
+    "value": "04  •  REGEN & GLAS"
   },
   "rain": {
     "type": "checkbox",
@@ -298,7 +325,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Tropfenmenge"
+    "help": "Tropfenmenge",
+    "tick": 1
   },
   "dropSize": {
     "type": "slider",
@@ -307,7 +335,8 @@
     "min": 35,
     "max": 220,
     "step": 1,
-    "help": "Tropfengröße"
+    "help": "Tropfengröße",
+    "tick": 1
   },
   "rainSpeed": {
     "type": "slider",
@@ -316,7 +345,8 @@
     "min": 0,
     "max": 200,
     "step": 1,
-    "help": "Fallgeschwindigkeit"
+    "help": "Fallgeschwindigkeit",
+    "tick": 1
   },
   "flow": {
     "type": "slider",
@@ -325,7 +355,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Unregelmäßiger Tropfenfluss"
+    "help": "Unregelmäßiger Tropfenfluss",
+    "tick": 1
   },
   "trail": {
     "type": "slider",
@@ -334,7 +365,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Wasserspuren"
+    "help": "Wasserspuren",
+    "tick": 1
   },
   "refraction": {
     "type": "slider",
@@ -343,7 +375,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Lichtbrechung"
+    "help": "Lichtbrechung",
+    "tick": 1
   },
   "lensDepth": {
     "type": "slider",
@@ -352,7 +385,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Optische Linsenstärke"
+    "help": "Optische Linsenstärke",
+    "tick": 1
   },
   "glass": {
     "type": "slider",
@@ -361,7 +395,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Glasdetails / kleine Tropfen"
+    "help": "Glasdetails / kleine Tropfen",
+    "tick": 1
   },
   "condensation": {
     "type": "slider",
@@ -370,7 +405,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Kondenswasser / feine Beschlagstruktur"
+    "help": "Kondenswasser / feine Beschlagstruktur",
+    "tick": 1
   },
   "dropShine": {
     "type": "slider",
@@ -379,7 +415,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Tropfen-Glanz"
+    "help": "Tropfen-Glanz",
+    "tick": 1
   },
   "wind": {
     "type": "slider",
@@ -388,7 +425,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Wind (50 = neutral)"
+    "help": "Wind (50 = neutral)",
+    "tick": 1
   },
   "dropVariance": {
     "type": "slider",
@@ -397,7 +435,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Unterschiedliche Größen und Bewegungen"
+    "help": "Unterschiedliche Größen und Bewegungen",
+    "tick": 1
   },
   "dropClusters": {
     "type": "slider",
@@ -406,7 +445,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Ungleichmäßige Tropfenverteilung"
+    "help": "Ungleichmäßige Tropfenverteilung",
+    "tick": 1
   },
   "trailChaos": {
     "type": "slider",
@@ -415,7 +455,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Unregelmäßige Wasserspuren und Wackler"
+    "help": "Unregelmäßige Wasserspuren und Wackler",
+    "tick": 1
   },
   "streak": {
     "type": "slider",
@@ -424,11 +465,12 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Regen im Hintergrund"
+    "help": "Regen im Hintergrund",
+    "tick": 1
   },
   "labelPhysics": {
     "type": "label",
-    "value": "WASSERPHYSIK & RINNEN"
+    "value": "05  •  WASSERPHYSIK"
   },
   "gravity": {
     "type": "slider",
@@ -436,7 +478,8 @@
     "value": 100,
     "min": 0,
     "max": 180,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "adhesion": {
     "type": "slider",
@@ -444,7 +487,8 @@
     "value": 48,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "coalescence": {
     "type": "slider",
@@ -452,7 +496,8 @@
     "value": 92,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "heavyDrops": {
     "type": "slider",
@@ -460,7 +505,12 @@
     "value": 68,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
+  },
+  "labelRivers": {
+    "type": "label",
+    "value": "WASSERRINNEN & WASSERFILM"
   },
   "wetGuide": {
     "type": "slider",
@@ -468,7 +518,8 @@
     "value": 85,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "dropStretch": {
     "type": "slider",
@@ -476,7 +527,8 @@
     "value": 76,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "trailWidth": {
     "type": "slider",
@@ -484,7 +536,8 @@
     "value": 66,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "filmAmount": {
     "type": "slider",
@@ -492,7 +545,8 @@
     "value": 80,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "filmFlow": {
     "type": "slider",
@@ -500,7 +554,8 @@
     "value": 45,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "filmSpread": {
     "type": "slider",
@@ -508,7 +563,8 @@
     "value": 44,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "trailDrying": {
     "type": "slider",
@@ -516,7 +572,8 @@
     "value": 18,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "filmRefraction": {
     "type": "slider",
@@ -524,7 +581,8 @@
     "value": 75,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "filmShine": {
     "type": "slider",
@@ -532,11 +590,12 @@
     "value": 64,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "labelAurora": {
     "type": "label",
-    "value": "AURORA"
+    "value": "06  •  AURORA"
   },
   "aurora": {
     "type": "checkbox",
@@ -560,7 +619,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Aurora-Intensität"
+    "help": "Aurora-Intensität",
+    "tick": 1
   },
   "auroraSpeed": {
     "type": "slider",
@@ -569,7 +629,8 @@
     "min": 0,
     "max": 150,
     "step": 1,
-    "help": "Aurora-Geschwindigkeit"
+    "help": "Aurora-Geschwindigkeit",
+    "tick": 1
   },
   "auroraHeight": {
     "type": "slider",
@@ -578,7 +639,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Aurora-Position (oben = 0)"
+    "help": "Aurora-Position (oben = 0)",
+    "tick": 1
   },
   "auroraWidth": {
     "type": "slider",
@@ -587,7 +649,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Aurora-Breite / Weichheit"
+    "help": "Aurora-Breite / Weichheit",
+    "tick": 1
   },
   "auroraWaves": {
     "type": "slider",
@@ -596,7 +659,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Aurora-Wellen"
+    "help": "Aurora-Wellen",
+    "tick": 1
   },
   "auroraRays": {
     "type": "slider",
@@ -605,7 +669,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Aurora-Lichtvorhänge / Strahlen"
+    "help": "Aurora-Lichtvorhänge / Strahlen",
+    "tick": 1
   },
   "auroraGlass": {
     "type": "slider",
@@ -614,7 +679,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Aurora über der Stadt / Glasspiegelung"
+    "help": "Aurora über der Stadt / Glasspiegelung",
+    "tick": 1
   },
   "auroraLayers": {
     "type": "slider",
@@ -623,7 +689,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Mehrere Aurora-Schichten"
+    "help": "Mehrere Aurora-Schichten",
+    "tick": 1
   },
   "auroraDetail": {
     "type": "slider",
@@ -632,7 +699,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Feinere Vorhangstruktur"
+    "help": "Feinere Vorhangstruktur",
+    "tick": 1
   },
   "auroraDrift": {
     "type": "slider",
@@ -641,7 +709,8 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Seitliches Fließen der Aurora"
+    "help": "Seitliches Fließen der Aurora",
+    "tick": 1
   },
   "auroraBloom": {
     "type": "slider",
@@ -650,12 +719,17 @@
     "min": 0,
     "max": 100,
     "step": 1,
-    "help": "Weicher Lichtschein der Aurora"
+    "help": "Weicher Lichtschein der Aurora",
+    "tick": 1
   },
   "auroraC": {
     "type": "color",
     "text": "Aurora-Farbe 3 / obere Atmosphäre",
     "value": "#e07cff"
+  },
+  "labelAuroraShape": {
+    "type": "label",
+    "value": "AURORA-FORM & STRUKTUR"
   },
   "auroraForm": {
     "type": "dropdown",
@@ -674,7 +748,8 @@
     "value": 66,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "auroraTurbulence": {
     "type": "slider",
@@ -682,7 +757,8 @@
     "value": 60,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "auroraColorSpread": {
     "type": "slider",
@@ -690,7 +766,8 @@
     "value": 62,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "auroraPulse": {
     "type": "slider",
@@ -698,7 +775,8 @@
     "value": 35,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "auroraPerspective": {
     "type": "slider",
@@ -706,11 +784,12 @@
     "value": 68,
     "min": 0,
     "max": 100,
-    "step": 1
+    "step": 1,
+    "tick": 1
   },
   "labelPerformance": {
     "type": "label",
-    "value": "PERFORMANCE"
+    "value": "07  •  LEISTUNG & OLED"
   },
   "fps": {
     "type": "slider",
@@ -719,7 +798,8 @@
     "min": 15,
     "max": 144,
     "step": 1,
-    "help": "FPS-Limit"
+    "help": "FPS-Limit",
+    "tick": 1
   },
   "quality": {
     "type": "slider",
@@ -728,7 +808,8 @@
     "min": 35,
     "max": 100,
     "step": 1,
-    "help": "Render-Auflösung in %"
+    "help": "Render-Auflösung in %",
+    "tick": 1
   },
   "pauseHidden": {
     "type": "checkbox",
@@ -742,6 +823,7 @@
     "min": 0,
     "max": 20,
     "step": 1,
-    "help": "Langsame Bildverschiebung (px)"
+    "help": "Langsame Bildverschiebung (px)",
+    "tick": 1
   }
 }
