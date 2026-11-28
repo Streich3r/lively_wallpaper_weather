@@ -1,0 +1,12 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "IVY • Weather Glass V2",
+  "Thumbnail": "thumbnail.jpg",
+  "Desc": "Dynamisches Wetterglas, Regen, Schnee, Nebel, Gewitter und Aurora. Frei einstellbarer Desktop-Hintergrund.",
+  "Author": "IVY",
+  "License": "",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "index.html",
+  "IsAbsolutePath": false
+}
