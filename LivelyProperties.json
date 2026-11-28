@@ -356,6 +356,33 @@
     "step": 1,
     "help": "Wind (50 = neutral)"
   },
+  "dropVariance": {
+    "type": "slider",
+    "text": "Tropfen-Variation",
+    "value": 72,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "help": "Unterschiedliche Größen und Bewegungen"
+  },
+  "dropClusters": {
+    "type": "slider",
+    "text": "Tropfen-Cluster / Verteilung",
+    "value": 58,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "help": "Ungleichmäßige Tropfenverteilung"
+  },
+  "trailChaos": {
+    "type": "slider",
+    "text": "Laufspur-Chaos",
+    "value": 64,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "help": "Unregelmäßige Wasserspuren und Wackler"
+  },
   "streak": {
     "type": "slider",
     "text": "Regen im Hintergrund",
@@ -446,6 +473,42 @@
     "max": 100,
     "step": 1,
     "help": "Aurora über der Stadt / Glasspiegelung"
+  },
+  "auroraLayers": {
+    "type": "slider",
+    "text": "Aurora-Lagen",
+    "value": 62,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "help": "Mehrere Aurora-Schichten"
+  },
+  "auroraDetail": {
+    "type": "slider",
+    "text": "Aurora-Detail / Falten",
+    "value": 58,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "help": "Feinere Vorhangstruktur"
+  },
+  "auroraDrift": {
+    "type": "slider",
+    "text": "Aurora-Drift",
+    "value": 42,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "help": "Seitliches Fließen der Aurora"
+  },
+  "auroraBloom": {
+    "type": "slider",
+    "text": "Aurora-Bloom",
+    "value": 60,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "help": "Weicher Lichtschein der Aurora"
   },
   "labelPerformance": {
     "type": "label",
